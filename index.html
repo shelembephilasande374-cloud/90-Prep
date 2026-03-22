@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>90+ Prep</title>
+
+<link rel="manifest" href="manifest.json">
+
+<style>
+body{
+font-family:Arial;
+margin:20px;
+background:#f4f4f4;
+}
+
+textarea{
+width:100%;
+height:120px;
+}
+
+button{
+padding:10px;
+margin:5px;
+}
+
+.card{
+background:white;
+padding:15px;
+margin:10px 0;
+border-radius:8px;
+cursor:pointer;
+}
+
+.back{
+display:none;
+color:#2563eb;
+}
+</style>
+</head>
+
+<body>
+
+<h1>90+ Prep – Exam Flashcards</h1>
+
+<textarea id="notes" placeholder="Paste your study notes here"></textarea>
+
+<br>
+
+<button onclick="generate()">Generate Flashcards</button>
+<button onclick="saveDeck()">Save Deck</button>
+<button onclick="exportCSV()">Export CSV</button>
+
+<h2>Summary</h2>
+<div id="summary"></div>
+
+<h2>Flashcards</h2>
+<div id="cards"></div>
+
+<script src="app.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+ navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
+
